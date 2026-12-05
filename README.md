@@ -217,9 +217,4 @@ The project provides a foundation for improving university parking management an
 - Retrain models when new parking data becomes available.
 - Develop a dashboard to display parking predictions.
 
----
 
-**Project:** University Parking Risk Prediction using MLOps  
-**Lab:** External Lab 11  
-**Environment:** Google Colab  
-**Language:** Python
